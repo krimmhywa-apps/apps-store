@@ -1,0 +1,38 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>قصص الأنبياء للأطفال</title><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#083F31"><link rel="icon" type="image/png" href="/icons/stories.png?v=2">
+<link rel="apple-touch-icon" href="/icons/stories-512.png?v=2">
+<style>
+:root{--g:#083F31;--g2:#052e23;--gold:#CCA834;--bg:#fdf6ec;--ink:#2b2b26}*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8}
+header{background:linear-gradient(135deg,var(--g2),var(--g));color:#fff;padding:14px;text-align:center;font-size:21px;font-weight:700;border-bottom:3px solid var(--gold);position:sticky;top:0;z-index:5}
+main{max-width:720px;margin:0 auto;padding:14px}
+.sec{font-size:20px;margin:16px 4px 10px}
+.card{background:#fff;border-radius:20px;padding:16px;margin:10px 0;box-shadow:0 2px 8px #0001}
+.btn{border:0;background:var(--g);color:#fff;border-radius:14px;padding:12px 20px;font:inherit;font-size:17px;cursor:pointer;margin:4px 2px}
+.btn.alt{background:#fff;color:var(--g);border:2px solid var(--g)}
+.btn.sm{padding:8px 14px;font-size:15px}
+.btn[disabled]{opacity:.4}
+.story-card{display:flex;align-items:center;gap:14px;width:100%;border:0;background:#fff;border-radius:20px;padding:12px;margin:8px 0;font:inherit;cursor:pointer;box-shadow:0 2px 8px #0001;text-align:right;color:var(--ink)}
+.story-card:active{transform:scale(.98)}
+.thumb{width:110px;flex:none;border-radius:14px;overflow:hidden;line-height:0}
+.thumb svg{width:100%;height:auto;display:block}
+.sc-body b{display:block;font-size:19px}
+.sc-play{display:inline-block;margin-top:6px;font-weight:700;font-size:15px}
+.scene{padding:8px}
+.scene svg{border-radius:14px}
+.story-text p{margin:10px 0;font-size:17.5px}
+.lesson{background:#fff8e1;border:2px solid var(--gold);border-radius:16px;padding:12px 16px;margin:12px 0;font-size:17px}
+.qq{font-size:18px;font-weight:700}
+.qopt{display:block;width:100%;border:2px solid #d9d3c3;background:#fff;border-radius:14px;padding:12px;font:inherit;font-size:17px;cursor:pointer;margin:6px 0;text-align:center;color:var(--ink)}
+.qopt.ok{border-color:#43aa5b;background:#e9f7ec;font-weight:700}
+.qopt.no{border-color:#d05050;background:#fdeaea}
+.pager{display:flex;justify-content:space-between;margin-top:14px}
+small{color:#6b7774}
+#splash{position:fixed;inset:0;background:var(--bg);display:grid;place-items:center;z-index:99;text-align:center;animation:sph .5s ease 1.3s forwards}
+#splash img{height:96px;width:auto}
+#splash .spt{color:#083F31;font-size:15px;margin-top:8px;font-weight:700}
+@keyframes sph{to{opacity:0;visibility:hidden}}
+</style></head><body>
+<div id="splash"><div><img src="brand/logo-light.png" alt="OmarTopia"><div class="spt">مقدم من عمر توبيا</div></div></div>
+<header>قصص الأنبياء للأطفال</header><main id="v"></main>
+<script src="data.js"></script><script src="app.js"></script></body></html>

@@ -1,0 +1,38 @@
+[
+ {
+  "id": "v-cc0-adhan",
+  "name": "أذان قصير (٤٢ ثانية)",
+  "file": "cc0-adhan.mp3",
+  "license": "CC0",
+  "author": "Aishatu98",
+  "source": "https://commons.wikimedia.org/wiki/File:Adhan.ogg",
+  "size": 421661
+ },
+ {
+  "id": "v-prophet-mosque",
+  "name": "أذان المسجد النبوي (تسجيل)",
+  "file": "prophet-mosque.mp3",
+  "license": "CC BY 3.0",
+  "author": "ejaz215 (Freesound)",
+  "source": "https://commons.wikimedia.org/wiki/File:33937_ejaz215_call-to-prayer-from-the-prophet-s-mo.ogg",
+  "size": 1866494
+ },
+ {
+  "id": "v-azan-andrewler",
+  "name": "أذان كامل ١",
+  "file": "azan-andrewler.mp3",
+  "license": "CC BY-SA 4.0",
+  "author": "Andrewler",
+  "source": "https://commons.wikimedia.org/wiki/File:Azan.ogg",
+  "size": 1835408
+ },
+ {
+  "id": "v-aaqib-azeez",
+  "name": "أذان كامل ٢",
+  "file": "aaqib-azeez.mp3",
+  "license": "CC BY-SA 4.0",
+  "author": "Aaqib Azeez (uploader Atcovi)",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Adhan_-_Muslim_Call_to_Prayer_-_Aaqib_Azeez.mp3",
+  "size": 865743
+ }
+]

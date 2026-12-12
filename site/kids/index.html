@@ -1,0 +1,51 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تعلّم والعب | أطفال</title><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#083F31"><link rel="icon" type="image/png" href="/icons/kids.png?v=2">
+<link rel="apple-touch-icon" href="/icons/kids-512.png?v=2">
+<style>
+:root{--g:#083F31;--g2:#052e23;--gold:#CCA834;--bg:#fdf6ec;--ink:#2b2b26}*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+header{background:linear-gradient(135deg,var(--g2),var(--g));color:#fff;padding:14px;text-align:center;font-size:21px;font-weight:700;border-bottom:3px solid var(--gold);position:sticky;top:0;z-index:5}
+main{max-width:720px;margin:0 auto;padding:14px}
+.sec{font-size:20px;margin:16px 4px 10px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.big-card{border:0;background:#fff;border-radius:20px;padding:18px 10px;font:inherit;cursor:pointer;text-align:center;box-shadow:0 2px 8px #0001;border-bottom:4px solid var(--ac,#ccc);color:var(--ink)}
+.big-card:active{transform:scale(.97)}
+.big-card .gl{display:block;font-size:38px;line-height:1.2;color:var(--ac)}
+.big-card b{display:block;font-size:18px;margin-top:6px}
+.mini-animal{display:block;width:56px;margin:0 auto}
+.card{background:#fff;border-radius:20px;padding:16px;margin:10px 0;box-shadow:0 2px 8px #0001}
+.btn{border:0;background:var(--g);color:#fff;border-radius:14px;padding:12px 20px;font:inherit;font-size:17px;cursor:pointer;margin:4px 2px}
+.btn.alt{background:#fff;color:var(--g);border:2px solid var(--g)}
+.btn.sm{padding:8px 14px;font-size:15px}
+.btn[disabled]{opacity:.4}
+.learn-card{background:#fff;border-radius:24px;padding:26px 16px;text-align:center;cursor:pointer;box-shadow:0 2px 8px #0001;user-select:none}
+.huge{font-size:110px;font-weight:700;line-height:1.2}
+.huge.sm{font-size:56px}
+.lword{font-size:26px;margin-top:8px}
+.dots{font-size:20px;color:#fb8b24;letter-spacing:6px;margin-top:6px}
+.swatch{width:120px;height:120px;border-radius:50%;margin:10px auto;border:3px solid #0002;display:block}
+.swatch.sm{width:64px;height:64px}
+.animal-big{width:180px;margin:0 auto}
+.pager{display:flex;justify-content:space-between;margin-top:14px}
+.match-wrap{display:flex;gap:14px}
+.col{flex:1;display:flex;flex-direction:column;gap:12px}
+.m-card{border:3px solid transparent;background:#fff;border-radius:18px;padding:10px;font:inherit;font-size:22px;font-weight:700;cursor:pointer;box-shadow:0 2px 6px #0001;min-height:86px}
+.m-card.sel{border-color:var(--gold);background:#fff8e1}
+.m-card.out{opacity:.25;pointer-events:none}
+.m-card.no{border-color:#d05050;background:#fdeaea}
+.m-card.word{display:grid;place-items:center}
+.pic-row{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px}
+.pic-th{border:2px solid #d9d3c3;background:#fff;border-radius:14px;padding:8px 16px;font:inherit;font-size:15px;cursor:pointer;white-space:nowrap}
+.pic-th.on{border-color:var(--g);background:#eaf3ef;font-weight:700}
+.palette{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:12px 0}
+.dot{width:42px;height:42px;border-radius:50%;border:2px solid #0002;cursor:pointer}
+.eraser{background:#fff;font-size:18px;color:#888}
+small{color:#6b7774}
+#splash{position:fixed;inset:0;background:var(--bg);display:grid;place-items:center;z-index:99;text-align:center;animation:sph .3s ease .3s forwards}
+#splash img{height:96px;width:auto}
+#splash .spt{color:#083F31;font-size:15px;margin-top:8px;font-weight:700}
+@keyframes sph{to{opacity:0;visibility:hidden}}
+</style></head><body>
+<div id="splash"><div><img src="brand/logo-light.png" alt="OmarTopia"><div class="spt">مقدم من عمر توبيا</div></div></div>
+<header>تعلّم والعب</header><main id="v"></main>
+<script src="data.js"></script><script src="app.js"></script></body></html>

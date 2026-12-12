@@ -1,0 +1,69 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ألغاز</title><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0f6b5c"><link rel="icon" type="image/png" href="/icons/puzzles.png?v=2">
+<link rel="apple-touch-icon" href="/icons/puzzles-512.png?v=2">
+<style>
+:root{--g:#0f6b5c;--g2:#0b4f44;--gold:#c8962e;--bg:#f6f3ec}*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,Tahoma,Arial,sans-serif;background:var(--bg);color:#1d2a2a;padding-bottom:70px;line-height:1.6}
+header{background:linear-gradient(135deg,var(--g2),var(--g));color:#fff;padding:14px;text-align:center;font-size:20px;position:sticky;top:0;z-index:5}
+main{max-width:720px;margin:0 auto;padding:14px}
+nav{position:fixed;bottom:0;inset-inline:0;background:#fff;display:flex;border-top:1px solid #ddd;z-index:5}
+nav button{flex:1;border:0;background:none;padding:8px 2px;font:inherit;font-size:12px;color:#6b7774}nav button b{display:block;font-size:20px;font-weight:400}nav button.on{color:var(--g);font-weight:700}
+.card{background:#fff;border-radius:16px;padding:16px;margin:10px 0;box-shadow:0 1px 4px #0001}
+.row{display:flex;justify-content:space-between;padding:10px 4px;border-bottom:1px solid #eee;font-size:17px}.row.next{background:#e8f3ef;border-radius:10px;font-weight:700}
+select,input{font:inherit;padding:9px;border-radius:10px;border:1px solid #ccc;width:100%;margin:4px 0}
+.btn{border:0;background:var(--g);color:#fff;border-radius:12px;padding:10px 16px;font:inherit;cursor:pointer}
+.q{font-family:"Amiri","Scheherazade New","Traditional Arabic",serif;font-size:26px;line-height:2.1;text-align:right}.q .n{color:var(--gold);font-size:18px;margin:0 4px}
+.bas{text-align:center;font-size:26px;color:var(--g2);font-family:"Amiri",serif}
+.surahs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}.surahs button{background:#fff;border:1px solid #e0dccd;border-radius:12px;padding:10px;font:inherit;text-align:right}
+.big{font-size:64px;text-align:center;color:var(--g)}.tas{width:190px;height:190px;border-radius:50%;border:0;background:var(--g);color:#fff;font-size:56px;display:block;margin:16px auto}
+.compass{width:200px;height:200px;border-radius:50%;border:4px solid var(--g);margin:14px auto;position:relative}.compass i{position:absolute;left:50%;top:8px;bottom:50%;width:4px;margin-left:-2px;background:var(--gold);transform-origin:bottom}
+small{color:#6b7774}
+
+:root{--g:#0e5c4e;--g2:#08382f;--gold:#d9ae4e;--bg:#f4f0e6;--ink:#1b2b28;--pat:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64' fill='none' stroke='%23fff' stroke-width='1'%3E%3Crect x='14' y='14' width='36' height='36'/%3E%3Crect x='14' y='14' width='36' height='36' transform='rotate(45 32 32)'/%3E%3Ccircle cx='32' cy='32' r='7'/%3E%3Cpath d='M0 0L14 14M64 0L50 14M0 64L14 50M64 64L50 50'/%3E%3C/svg%3E")}
+body{background:var(--bg) var(--pat) 0 0/64px;background-blend-mode:soft-light}
+body::before{content:"";position:fixed;inset:0;background:var(--bg);opacity:.93;z-index:-1}
+header{background:linear-gradient(135deg,var(--g2),var(--g));position:sticky;top:0;z-index:5;padding:14px;font-weight:700;letter-spacing:.3px;border-bottom:3px solid var(--gold);overflow:hidden}
+header::before{content:"";position:absolute;inset:0;background:var(--pat) center/64px;opacity:.10}
+header span{position:relative}
+.card{border:1px solid #e7dfc9;box-shadow:0 2px 10px #0a3a3118}
+.hero{position:relative;border-radius:22px;padding:22px 16px 18px;margin:4px 0 12px;color:#fff;text-align:center;overflow:hidden;background:linear-gradient(160deg,var(--h1,#08382f),var(--h2,#0e5c4e));box-shadow:0 6px 18px #0a3a3140}
+.hero::before{content:"";position:absolute;inset:0;background:var(--pat) center/64px;opacity:.13}
+.hero::after{content:"";position:absolute;left:50%;top:-70px;width:220px;height:220px;margin-left:-110px;border-radius:50%;background:radial-gradient(circle,var(--glow,#ffd97a55),transparent 68%)}
+.hero>*{position:relative;z-index:1}
+.hero .place{font-size:14px;opacity:.9}
+.hero .nx{font-size:15px;margin-top:10px;color:var(--gold);letter-spacing:.5px}
+.hero .pn{font-size:34px;font-weight:700;line-height:1.3}
+.hero .cd{font-size:46px;font-weight:300;font-variant-numeric:tabular-nums;margin:6px 0 10px;direction:ltr;letter-spacing:2px}
+.hero .bar{height:5px;border-radius:5px;background:#ffffff30;margin:0 18px 12px;overflow:hidden}.hero .bar i{display:block;height:100%;background:var(--gold);border-radius:5px;transition:width 1s linear}
+.hero .dt{font-size:13px;opacity:.85}
+.tl{background:#fff;border-radius:18px;padding:6px 12px;border:1px solid #e7dfc9}
+.tl .row{padding:12px 8px;font-size:17px;border-bottom:1px solid #f0ead9}.tl .row:last-child{border:0}
+.tl .row.next{background:linear-gradient(90deg,#fff7e1,#fff);border-radius:12px;border:1px solid #ecd9a2;color:#6b4d09;font-weight:700;box-shadow:inset 3px 0 0 var(--gold)}
+.tl .row.past{opacity:.5}
+.tl .row span:last-child{font-variant-numeric:tabular-nums}
+nav{border-top:1px solid #e3dac0;box-shadow:0 -4px 14px #0a3a3114}nav button.on{color:var(--g)}nav button.on b{filter:none}
+.btn{background:linear-gradient(135deg,var(--g2),var(--g))}
+.hero.p-fajr{--h1:#141a4a;--h2:#2a5d78;--glow:#9fc8ff44}
+.hero.p-morning{--h1:#0f6a5c;--h2:#c9a24a;--glow:#fff0a066}
+.hero.p-noon{--h1:#08607a;--h2:#18a58a;--glow:#d6fff466}
+.hero.p-afternoon{--h1:#0b5a47;--h2:#b98a2e;--glow:#ffd27a55}
+.hero.p-sunset{--h1:#3a1d5a;--h2:#d2683a;--glow:#ffb37a66}
+.hero.p-night{--h1:#070f2b;--h2:#13305e;--glow:#7fa6ff33}
+.stars{position:absolute;inset:0;background-image:radial-gradient(1.2px 1.2px at 12% 22%,#fff,transparent),radial-gradient(1px 1px at 78% 14%,#fff,transparent),radial-gradient(1.4px 1.4px at 64% 60%,#fffc,transparent),radial-gradient(1px 1px at 30% 70%,#fffa,transparent),radial-gradient(1.2px 1.2px at 90% 76%,#fff,transparent),radial-gradient(1px 1px at 46% 10%,#fffb,transparent);opacity:.8;display:none}
+.hero.p-night .stars,.hero.p-fajr .stars{display:block}
+
+.opt{display:block;width:100%;text-align:right;background:#fff;border:2px solid #e7dfc9;border-radius:14px;padding:14px;margin:8px 0;font:inherit;font-size:18px;color:var(--ink)}
+.opt.ok{background:#e3f6ea;border-color:#2e9e5b}.opt.no{background:#fdeaea;border-color:#d05050}
+.qtxt{font-size:22px;line-height:1.8;font-weight:700;margin:6px 0 10px}
+.mode{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid #e7dfc9;border-radius:18px;padding:16px;margin:10px 0;width:100%;font:inherit;text-align:right;color:var(--ink)}
+.mode b{font-size:19px;display:block}.mode i{font-style:normal;font-size:34px}
+.stat{display:flex;justify-content:space-around;text-align:center}.stat b{display:block;font-size:22px;color:var(--gold)}
+.tile{display:inline-block;min-width:44px;margin:4px;padding:10px 0;border-radius:12px;background:#fff;border:2px solid #e7dfc9;font-size:24px;text-align:center;font-family:inherit;color:var(--ink)}
+.slot{border-style:dashed;background:#fbf8ef}.stars{font-size:30px;color:var(--gold);text-align:center}
+.adslot{display:none!important}
+#splash{position:fixed;inset:0;background:var(--bg);display:grid;place-items:center;z-index:99;text-align:center;animation:sph .5s ease 1.3s forwards}
+#splash img{height:96px;width:auto}
+#splash .spt{color:#083F31;font-size:15px;margin-top:8px;font-weight:700}
+@keyframes sph{to{opacity:0;visibility:hidden}}
+</style></head><body><div id="splash"><div><img src="brand/logo-light.png" alt="OmarTopia"><div class="spt">مقدم من عمر توبيا</div></div></div>
+<header><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;width:1.15em;height:1.15em;vertical-align:-.22em" aria-hidden="true"><path d="M4 7h3a1 1 0 0 0 1-1V5a2 2 0 0 1 4 0v1a1 1 0 0 0 1 1h3a1 1 0 0 1 1 1v3a1 1 0 0 0 1 1h1a2 2 0 0 1 0 4h-1a1 1 0 0 0-1 1v3a1 1 0 0 1-1 1h-3a1 1 0 0 1-1-1v-1a2 2 0 0 0-4 0v1a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1h1a2 2 0 0 0 0-4H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1z"/></svg> ألغاز</span></header><main id="v"></main><script src="data.js"></script><script src="app.js"></script></body></html>

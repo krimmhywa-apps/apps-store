@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="app-version" content="1.3">
+<meta charset="utf-8">
+<meta name="color-scheme" content="light"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
+<meta name="theme-color" content="#1A5C54">
+<title>قرآني</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230C403E'/%3E%3Cpath d='M32 14c-5-4-12-5-18-4v34c6-1 13 0 18 4 5-4 12-5 18-4V10c-6-1-13 0-18 4z' fill='none' stroke='%23E7CE8E' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="brand/logo-header.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="قرآني">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="styles.css">
+
+  <link rel="apple-touch-startup-image" media="(device-width: 390px) and (device-height: 844px)" href="splash/splash-390x844.png">
+  <link rel="apple-touch-startup-image" media="(device-width: 393px) and (device-height: 852px)" href="splash/splash-393x852.png">
+  <link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 896px)" href="splash/splash-414x896.png">
+  <link rel="apple-touch-startup-image" media="(device-width: 430px) and (device-height: 932px)" href="splash/splash-430x932.png">
+  <link rel="apple-touch-startup-image" media="(device-width: 375px) and (device-height: 667px)" href="splash/splash-375x667.png">
+  <link rel="apple-touch-startup-image" media="(device-width: 360px) and (device-height: 800px)" href="splash/splash-360x800.png">
+
+<style>
+#pwaInstall{position:fixed;inset-inline:0;bottom:calc(76px + env(safe-area-inset-bottom));margin-inline:auto;width:max-content;
+max-width:86vw;display:flex;align-items:center;gap:8px;padding:13px 26px;border:0;border-radius:999px;
+background:linear-gradient(135deg,#F6DFA6,#D9B463 55%,#C39A45);color:#0C403E;font-family:inherit;font-size:16px;font-weight:800;
+box-shadow:0 10px 26px rgba(12,64,62,.28),inset 0 1px 0 rgba(255,255,255,.65);z-index:60;cursor:pointer}
+#pwaInstall[hidden]{display:none}
+#pwaHint{position:fixed;inset-inline:0;bottom:calc(76px + env(safe-area-inset-bottom));margin-inline:auto;width:max-content;max-width:88vw;
+background:#0C403E;color:#F4EFE2;font-family:inherit;font-size:13px;line-height:1.7;padding:10px 16px;border-radius:14px;
+box-shadow:0 8px 20px rgba(0,0,0,.25);z-index:60;text-align:center}
+#pwaHint[hidden]{display:none}
+</style>
+</head>
+<body>
+<main id="app" class="app"></main>
+<nav id="tabbar" class="tabbar" aria-label="التنقل"></nav>
+<script src="lib/adhan.js"></script>
+<script src="app.js"></script>
+<script>
+if ('serviceWorker' in navigator && location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1') {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('sw.js').then((reg) => { try { reg.update(); } catch (e) {} }).catch(() => {});
+  });
+  let __reloaded = false;
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.addEventListener('controllerchange', () => {
+      if (__reloaded) return; __reloaded = true;
+      location.reload();
+    });
+  }
+}
+</script>
+<button id="pwaInstall" type="button" hidden>ثبّت التطبيق على الشاشة</button>
+<div id="pwaHint" hidden></div>
+
+<script>
+(function(){
+  var b=document.getElementById('pwaInstall'), hint=document.getElementById('pwaHint'), deferred=null;
+  function hide(){ if(b) b.hidden=true; }
+  window.addEventListener('beforeinstallprompt', function(e){
+    e.preventDefault(); deferred=e; if(b) b.hidden=false; if(hint) hint.hidden=true;
+  });
+  window.addEventListener('appinstalled', function(){ hide(); if(hint) hint.hidden=true; });
+  if(b) b.addEventListener('click', function(){
+    if(!deferred){ hide(); return; }
+    deferred.prompt();
+    deferred.userChoice.then(function(){ deferred=null; hide(); }).catch(function(){ deferred=null; hide(); });
+  });
+  // iOS and browsers without the prompt: show a short manual hint once
+  window.addEventListener('load', function(){
+    var isStandalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+    if(isStandalone) return;
+    setTimeout(function(){
+      if(deferred || (b && !b.hidden)) return;
+      var ua = navigator.userAgent || '';
+      var ios = /iPad|iPhone|iPod/.test(ua);
+      if(!ios) return;
+      if(hint){ hint.textContent = 'ثبّته: زرار المشاركة تحت، وبعدين «إضافة إلى الشاشة الرئيسية»'; hint.hidden=false;
+        setTimeout(function(){ hint.hidden=true; }, 9000); }
+    }, 2500);
+  });
+})();
+</script>
+</body>
+</html>

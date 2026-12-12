@@ -1,0 +1,4 @@
+// Network-first: fresh files reach installed copies automatically; offline uses the cache.
+const C='stories-v3';self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(['./','index.html','app.js','data.js','manifest.json','/icons/stories.png?v=2','/icons/stories-512.png?v=2','brand/logo-light.png','brand/symbol.svg','audio/s1.mp3','audio/s2.mp3','audio/s3.mp3','audio/s4.mp3','audio/s5.mp3','audio/fx-correct.mp3','audio/fx-try.mp3'])))});
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!=C).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
+self.addEventListener('fetch',e=>{if(e.request.method!='GET')return;e.respondWith(fetch(e.request,{cache:'no-cache'}).then(x=>{if(x.ok){const y=x.clone();caches.open(C).then(c=>c.put(e.request,y))}return x}).catch(()=>caches.match(e.request)))});

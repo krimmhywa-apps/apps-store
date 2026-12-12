@@ -1,0 +1,22 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>جارٍ تجهيز التحميل…</title>
+<link rel="icon" type="image/svg+xml" href="/brand/symbol.svg">
+<meta http-equiv="refresh" content="5;url=/files/qarya-1.1.0.apk">
+<style>html,body{margin:0;height:100%;background:#0B3B2E;color:#F4EFE2;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+body{display:grid;place-items:center;text-align:center;padding:24px}
+a{color:#F2C879}p{font-size:16px;line-height:1.7;max-width:22em}</style>
+</head><body><div><p>جارٍ تجهيز التحميل…</p>
+<p style="font-size:14px;opacity:.75">لو ما بدأش التحميل، <a href="/files/qarya-1.1.0.apk" rel="nofollow">اضغط هنا</a>.</p></div>
+<script async src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "85e32158ac69448c9ffbb8956a5abdd1"}'></script>
+<script>
+(function(){
+  var url="/files/qarya-1.1.0.apk", done=false;
+  function go(){ if(done) return; done=true; location.replace(url); }
+  function later(){ setTimeout(go, 400); }
+  if (document.readyState==='complete') later(); else window.addEventListener('load', later);
+  setTimeout(go, 2500);
+})();
+</script>
+</body></html>
