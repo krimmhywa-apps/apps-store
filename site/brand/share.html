@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>بطاقة المشاركة</title>
+<style>
+  @font-face{font-family:'CairoX';src:local('Cairo'),local('Tahoma'),local('Arial');}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1200px;height:630px;overflow:hidden}
+  body{font-family:'CairoX',system-ui,'Segoe UI',Tahoma,Arial,sans-serif;
+    background:radial-gradient(120% 120% at 80% 0%, #137a5e 0%, #0E5C46 38%, #083F31 100%);
+    color:#fff;display:flex;align-items:center;justify-content:center;padding:56px 80px;gap:40px}
+  .txt{flex:1;min-width:0;text-align:center;max-width:940px;margin:0 auto}
+  .brandline{display:flex;align-items:center;justify-content:center;gap:16px;margin-bottom:24px}
+  .brandline img{height:78px;width:auto;filter:drop-shadow(0 6px 16px rgba(0,0,0,.28))}
+  .brandline .n{font-size:22px;font-weight:800;letter-spacing:.5px;color:#E9DFC0;opacity:.95}
+  h1{font-size:66px;line-height:1.15;font-weight:900;letter-spacing:-.5px;margin:0 0 18px}
+  h1 span{color:#E8C766}
+  p{font-size:27px;line-height:1.55;color:#DCEAE4;max-width:640px}
+  .badges{margin-top:30px;display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+  .badges i{font-style:normal;font-size:19px;font-weight:700;background:rgba(255,255,255,.13);
+    border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:9px 18px;color:#F2F7F4}
+  .art{flex:0 0 300px;display:grid;place-items:center}
+  .art img.icon{width:250px;height:250px;border-radius:56px;box-shadow:0 24px 60px rgba(0,0,0,.4);background:#fff}
+  .appname{margin-top:20px;text-align:center;font-size:34px;font-weight:900}
+  .appcat{margin-top:6px;text-align:center;font-size:20px;color:#CFE3DA}
+  .gold{position:absolute;bottom:0;left:0;right:0;height:10px;background:linear-gradient(90deg,#CCA834,#E8C766,#CCA834)}
+  .wrap{position:relative;width:1200px;height:630px}
+</style>
+</head>
+<body>
+<div class="wrap" style="display:flex;align-items:center;justify-content:center;padding:56px 80px;gap:40px;width:1200px;height:630px">
+  <div class="txt">
+    <div class="brandline"><img id="logo" src="/brand/logo-dark.webp" alt="OmarTopia"><span class="n">OmarTopia · عمر توبيا</span></div>
+    <h1 id="title">متجر <span>عمر توبيا</span></h1>
+    <p id="sub">تطبيقات وألعاب عربية مجانية — تنزيل مباشر للأندرويد، من غير حساب.</p>
+    <div class="badges" id="badges"><i>١١ تطبيق</i><i>١٣٩ تطبيق مفتوح المصدر</i><i>بدون حساب</i></div>
+  </div>
+  <div class="art" id="art" style="display:none">
+    <img class="icon" id="appicon" src="" alt="">
+  </div>
+</div>
+<div class="gold"></div>
+<script>
+(function () {
+  var p = new URLSearchParams(location.search);
+  var app = p.get('app');
+  if (!app) return;
+  var data = { qurani:['قرآني','قرآن · عمر توبيا','/icons/qurani.png'],
+    rafeeq:['رفيق الجنة','قرآن · عمر توبيا','/icons/rafeeq.png'],
+    muslim:['أدوات المسلم','أدوات · عمر توبيا','/icons/muslim.png'],
+    kids:['تعلّم والعب','أطفال · عمر توبيا','/icons/kids.png'],
+    stories:['قصص الأنبياء للأطفال','أطفال · عمر توبيا','/icons/stories.png'],
+    puzzles:['ألغاز','ألعاب · عمر توبيا','/icons/puzzles.png'],
+    pharaoh:['بقاء الفرعون','ألعاب · عمر توبيا','/icons/pharaoh.png'],
+    qarya:['حصن الصحراء','ألعاب · عمر توبيا','/icons/qarya.png'],
+    grill:['مشويات القطب','ألعاب · عمر توبيا','/icons/grill.png'],
+    floodwall:['جدار الطوفان','ألعاب · عمر توبيا','/icons/floodwall.png'],
+    sandsort:['رمل ملوّن','ألعاب · عمر توبيا','/icons/sandsort.png'] }[app];
+  if (!data) return;
+  document.getElementById('title').textContent = data[0];
+  document.getElementById('sub').textContent = 'تطبيق مجاني من عمر توبيا — تنزيل مباشر للأندرويد.';
+  document.getElementById('badges').innerHTML = '<i>مجاني</i><i>بدون حساب</i><i>من OmarTopia</i>';
+  document.getElementById('art').style.display = 'grid';
+  document.getElementById('appicon').src = data[2];
+  document.getElementById('appname').textContent = data[0];
+  document.getElementById('appcat').textContent = data[1];
+})();
+</script>
+</body>
+</html>
