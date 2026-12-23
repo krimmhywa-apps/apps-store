@@ -1,0 +1,949 @@
+[
+ {
+  "id": "qurani",
+  "name": "قرآني",
+  "category": "قرآن",
+  "page": "/app/qurani/",
+  "icon": "/icons/qurani.png",
+  "download": "/files/qurani.apk",
+  "size": 5301967,
+  "sha256": "9fb00f5057e40d9d2dbffeab0d15fafb5e5a0b9a8c68dd505345475cf388af46",
+  "version": "1.4.0",
+  "version_code": 10102,
+  "package": "com.omartopia.qurani",
+  "min_android": "5.0",
+  "target_android": "14",
+  "updated": "2026-12-22",
+  "permissions": [
+   {
+    "code": "android.permission.POST_NOTIFICATIONS",
+    "ar": "إظهار الإشعارات",
+    "level": "note"
+   },
+   {
+    "code": "android.permission.SCHEDULE_EXACT_ALARM",
+    "ar": "تنبيهات في وقت محدد بدقة",
+    "level": "note"
+   },
+   {
+    "code": "android.permission.USE_EXACT_ALARM",
+    "ar": "تنبيهات في وقت محدد بدقة",
+    "level": "note"
+   },
+   {
+    "code": "android.permission.RECEIVE_BOOT_COMPLETED",
+    "ar": "يشتغل تاني بعد إعادة تشغيل الموبايل",
+    "level": "note"
+   },
+   {
+    "code": "android.permission.WAKE_LOCK",
+    "ar": "إبقاء الشاشة/الجهاز صاحي أثناء التشغيل",
+    "level": "note"
+   },
+   {
+    "code": "android.permission.FOREGROUND_SERVICE",
+    "ar": "خدمة شغّالة في الخلفية",
+    "level": "note"
+   },
+   {
+    "code": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+    "ar": "تشغيل صوت في الخلفية",
+    "level": "note"
+   },
+   {
+    "code": "android.permission.VIBRATE",
+    "ar": "الاهتزاز",
+    "level": "note"
+   }
+  ],
+  "permissions_summary": "مفيش أذونات حساسة",
+  "releases": [
+   {
+    "version": "1.4.0",
+    "name": "1.4.0 (الحالية)",
+    "date": "2026-12-22",
+    "size": 5301967,
+    "sha256": "9fb00f5057e40d9d2dbffeab0d15fafb5e5a0b9a8c68dd505345475cf388af46",
+    "url": "/files/qurani.apk",
+    "current": true
+   },
+   {
+    "version": "qurani-v1.0.0",
+    "name": "21-qurani-1.0.0.apk",
+    "date": "2026-12-11",
+    "size": 6732821,
+    "sha256": "d6ba563cd419eaa6d93bc3d1499dcbcd6e8f32304c500b233fd400cb152f84bc",
+    "url": "https://github.com/krimmhywa-apps/apps-store/releases/download/qurani-v1.0.0/21-qurani-1.0.0.apk",
+    "current": false
+   },
+   {
+    "version": "qurani-omartopia-v1.0.0",
+    "name": "3-qurani-1.0.0-omartopia.apk",
+    "date": "2026-12-11",
+    "size": 6732825,
+    "sha256": "ef9032afbdc4fd0a93a928c6e9a6108f73aa287f9f2c53046f6c635f59e07882",
+    "url": "https://github.com/krimmhywa-apps/apps-store/releases/download/qurani-omartopia-v1.0.0/3-qurani-1.0.0-omartopia.apk",
+    "current": false
+   }
+  ],
+  "tagline": "",
+  "shots": [
+   "/shots/qurani-1-home.png",
+   "/shots/qurani-2-mushaf.png",
+   "/shots/qurani-3-read.png",
+   "/shots/qurani-4-prayer.png"
+  ],
+  "bullets": [],
+  "desc": "من عمر توبيا — مصحف كامل بالرسم العثماني، أذكار الصباح والمساء والنوم، مواقيت الصلاة والقبلة والسبحة — كلها أوفلاين على موبايلك. مجاني، من غير حسابات، ومن غير إعلانات جوّه القراءة."
+ },
+ {
+  "id": "rafeeq",
+  "name": "رفيق الجنة",
+  "category": "قرآن",
+  "page": "/app/rafeeq/",
+  "icon": "/icons/rafeeq.png",
+  "download": "https://github.com/krimmhywa-apps/apps-store/releases/download/v1.2/rafiq-aljanna-v1.2.apk",
+  "size": 293107141,
+  "sha256": "d30979ca2ea86f1eccaba8c6fdb2a36877b22ce3c720b899fa71d20dc3ccffee",
+  "version": "1.2",
+  "version_code": 4,
+  "package": "com.rafiq.janna",
+  "min_android": "6.0",
+  "target_android": "13",
+  "updated": "2026-12-03",
+  "permissions": [
+   {
+    "code": "android.permission.INTERNET",
+    "ar": "الاتصال بالإنترنت",
+    "level": "net"
+   },
+   {
+    "code": "android.permission.ACCESS_NETWORK_STATE",
+    "ar": "معرفة حالة الشبكة",
+    "level": "net"
+   },
+   {
+    "code": "android.permission.RECORD_AUDIO",
+    "ar": "تسجيل الصوت من الميكروفون",
+    "level": "danger"
+   },
+   {
+    "code": "android.permission.POST_NOTIFICATIONS",
+    "ar": "إظهار الإشعارات",
+    "level": "note"
+   },
+   {
+    "code": "android.permission.FOREGROUND_SERVICE",
+    "ar": "خدمة شغّالة في الخلفية",
+    "level": "note"
+   },
+   {
+    "code": "android.permission.WAKE_LOCK",
+    "ar": "إبقاء الشاشة/الجهاز صاحي أثناء التشغيل",
+    "level": "note"
+   },
+   {
+    "code": "android.permission.USE_EXACT_ALARM",
+    "ar": "تنبيهات في وقت محدد بدقة",
+    "level": "note"
+   },
+   {
+    "code": "android.permission.SCHEDULE_EXACT_ALARM",
+    "ar": "تنبيهات في وقت محدد بدقة",
+    "level": "note"
+   },
+   {
+    "code": "android.permission.RECEIVE_BOOT_COMPLETED",
+    "ar": "يشتغل تاني بعد إعادة تشغيل الموبايل",
+    "level": "note"
+   }
+  ],
+  "permissions_summary": "1 أذونات حساسة",
+  "releases": [
+   {
+    "version": "1.2",
+    "name": "1.2 (الحالية)",
+    "date": "2026-12-03",
+    "size": 293107141,
+    "sha256": "d30979ca2ea86f1eccaba8c6fdb2a36877b22ce3c720b899fa71d20dc3ccffee",
+    "url": "https://github.com/krimmhywa-apps/apps-store/releases/download/v1.2/rafiq-aljanna-v1.2.apk",
+    "current": true
+   }
+  ],
+  "tagline": "تطبيق القرآن الكريم بصوت الحصري، بدون إعلانات",
+  "shots": [
+   "/shots/rafeeq-1.webp",
+   "/shots/rafeeq-2.webp"
+  ],
+  "bullets": [
+   "القرآن كامل بصوت الحصري",
+   "بدون إعلانات",
+   "يتحدث فوق النسخة القديمة بدون فقد بياناتك"
+  ],
+  "desc": "من عمر توبيا — المصحف كامل مع تلاوة بصوت الشيخ الحصري داخل التطبيق، بدون أي إعلانات. حجم الملف كبير (حوالي 293 ميجا) لأن التلاوة كاملة بداخله."
+ },
+ {
+  "id": "muslim",
+  "name": "أدوات المسلم",
+  "category": "أدوات",
+  "page": "/app/muslim/",
+  "icon": "/icons/muslim.png",
+  "download": "https://github.com/krimmhywa-apps/apps-store/releases/download/apks-2026-12-11/muslimtools-1.1.0.apk",
+  "size": 12890383,
+  "sha256": "d1f97ad1709ae9df77982db1e430238e60566a4985845b07cdadb6613befe5e5",
+  "version": "1.1.0",
+  "version_code": 10100,
+  "package": "com.muslim.tools",
+  "min_android": "7.0",
+  "target_android": "16",
+  "updated": "2026-12-11",
+  "permissions": [
+   {
+    "code": "android.permission.INTERNET",
+    "ar": "الاتصال بالإنترنت",
+    "level": "net"
+   },
+   {
+    "code": "android.permission.ACCESS_NETWORK_STATE",
+    "ar": "معرفة حالة الشبكة",
+    "level": "net"
+   },
+   {
+    "code": "com.google.android.gms.permission.AD_ID",
+    "ar": "معرّف الإعلانات، بيستخدم للتتبّع",
+    "level": "ads"
+   },
+   {
+    "code": "android.permission.VIBRATE",
+    "ar": "الاهتزاز",
+    "level": "note"
+   },
+   {
+    "code": "android.permission.ACCESS_ADSERVICES_TOPICS",
+    "ar": "مواضيع الإعلانات، تتبّع",
+    "level": "ads"
+   },
+   {
+    "code": "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
+    "ar": "قياس الإعلانات، تتبّع",
+    "level": "ads"
+   },
+   {
+    "code": "android.permission.ACCESS_ADSERVICES_AD_ID",
+    "ar": "معرّف الإعلانات، تتبّع",
+    "level": "ads"
+   },
+   {
+    "code": "com.karimapps.muslimtools.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+    "ar": "إذن داخلي من مكتبات أندرويد (مش خطر)",
+    "level": "sys"
+   }
+  ],
+  "permissions_summary": "مفيش أذونات حساسة",
+  "releases": [
+   {
+    "version": "1.1.0",
+    "name": "1.1.0 (الحالية)",
+    "date": "2026-12-11",
+    "size": 12890383,
+    "sha256": "d1f97ad1709ae9df77982db1e430238e60566a4985845b07cdadb6613befe5e5",
+    "url": "https://github.com/krimmhywa-apps/apps-store/releases/download/apks-2026-12-11/muslimtools-1.1.0.apk",
+    "current": true
+   },
+   {
+    "version": "apks-2026-12-11",
+    "name": "muslim-tools-v1.2.apk",
+    "date": "2026-12-11",
+    "size": 7280628,
+    "sha256": "abbda526bbc586721aaefb4fee23bf148e8bcdd883303e1f68a3806623544b87",
+    "url": "https://github.com/krimmhywa-apps/apps-store/releases/download/apks-2026-12-11/muslim-tools-v1.2.apk",
+    "current": false
+   },
+   {
+    "version": "muslim-v1.0",
+    "name": "muslim-tools.apk",
+    "date": "2026-12-03",
+    "size": 2234045,
+    "sha256": "953522214c80889580bbe2e67b451752c29838ab12ca47f4c942389b42396173",
+    "url": "https://github.com/krimmhywa-apps/apps-store/releases/download/muslim-v1.0/muslim-tools.apk",
+    "current": false
+   }
+  ],
+  "tagline": "مصحف، مواقيت الصلاة، القبلة، المسبحة، الزكاة",
+  "shots": [
+   "/shots/muslim-1.webp",
+   "/shots/muslim-2.webp"
+  ],
+  "bullets": [
+   "المصحف كامل (بدون صوت)",
+   "مواقيت الصلاة لأي مدينة في العالم",
+   "أذان بأصوات متعددة وتنبيهات",
+   "اتجاه القبلة",
+   "مسبحة وحاسبة الزكاة",
+   "يفتح ويشتغل من غير إنترنت"
+  ],
+  "desc": "من عمر توبيا — نسخة ويب خفيفة تشتغل من المتصفح وتتثبت على الشاشة الرئيسية. المصحف بالرسم العثماني من مصدر Tanzil."
+ },
+ {
+  "id": "kids",
+  "name": "تعلّم والعب",
+  "category": "أطفال",
+  "page": "/app/kids/",
+  "icon": "/icons/kids.png",
+  "download": "https://github.com/krimmhywa-apps/apps-store/releases/download/apks-2026-12-11/learnplay-1.1.0.apk",
+  "size": 10470202,
+  "sha256": "8ff359d98a1bc9f1d8483c5f951c56ca333df8d2503bbbc267da75e7649fa03b",
+  "version": "1.1.0",
+  "version_code": 10100,
+  "package": "com.karimapps.learnplay",
+  "min_android": "7.0",
+  "target_android": "16",
+  "updated": "2026-12-11",
+  "permissions": [
+   {
+    "code": "android.permission.INTERNET",
+    "ar": "الاتصال بالإنترنت",
+    "level": "net"
+   },
+   {
+    "code": "android.permission.ACCESS_NETWORK_STATE",
+    "ar": "معرفة حالة الشبكة",
+    "level": "net"
+   },
+   {
+    "code": "com.google.android.gms.permission.AD_ID",
+    "ar": "معرّف الإعلانات، بيستخدم للتتبّع",
+    "level": "ads"
+   },
+   {
+    "code": "android.permission.ACCESS_ADSERVICES_TOPICS",
+    "ar": "مواضيع الإعلانات، تتبّع",
+    "level": "ads"
+   },
+   {
+    "code": "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
+    "ar": "قياس الإعلانات، تتبّع",
+    "level": "ads"
+   },
+   {
+    "code": "android.permission.ACCESS_ADSERVICES_AD_ID",
+    "ar": "معرّف الإعلانات، تتبّع",
+    "level": "ads"
+   },
+   {
+    "code": "com.karimapps.learnplay.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+    "ar": "إذن داخلي من مكتبات أندرويد (مش خطر)",
+    "level": "sys"
+   }
+  ],
+  "permissions_summary": "مفيش أذونات حساسة",
+  "releases": [
+   {
+    "version": "1.1.0",
+    "name": "1.1.0 (الحالية)",
+    "date": "2026-12-11",
+    "size": 10470202,
+    "sha256": "8ff359d98a1bc9f1d8483c5f951c56ca333df8d2503bbbc267da75e7649fa03b",
+    "url": "https://github.com/krimmhywa-apps/apps-store/releases/download/apks-2026-12-11/learnplay-1.1.0.apk",
+    "current": true
+   }
+  ],
+  "tagline": "حروف وأرقام وألوان وحيوانات بالصوت، وألعاب تعليمية للأطفال",
+  "shots": [
+   "/shots/kids-1.webp",
+   "/shots/kids-2.webp"
+  ],
+  "bullets": [
+   "٢٨ حرفًا بالصوت مع كلمات مثال",
+   "أرقام وألوان و١٢ حيوانًا بالصوت",
+   "٣ ألعاب: توصيل، اختر الصح، تلوين",
+   "يفتح ويشتغل من غير إنترنت"
+  ],
+  "desc": "من عمر توبيا — تطبيق تعليمي للأطفال من ٣ إلى ٧ سنوات: الحروف مع كلمات مثال، الأرقام، الألوان، والحيوانات — كلها بصوت واضح محفوظ داخل التطبيق. وفيه ٣ ألعاب بسيطة: توصيل الحيوان باسمه، اختر الصح…"
+ },
+ {
+  "id": "stories",
+  "name": "قصص الأنبياء للأطفال",
+  "category": "أطفال",
+  "page": "/app/stories/",
+  "icon": "/icons/stories.png",
+  "download": "https://github.com/krimmhywa-apps/apps-store/releases/download/apks-2026-12-11/stories-1.1.0.apk",
+  "size": 12874136,
+  "sha256": "d6bfd61d5d9f40ae5082b98f244d728b583a7c83bdb4398531f4e3693a6d020f",
+  "version": "1.1.0",
+  "version_code": 10100,
+  "package": "com.karimapps.stories",
+  "min_android": "7.0",
+  "target_android": "16",
+  "updated": "2026-12-11",
+  "permissions": [
+   {
+    "code": "android.permission.INTERNET",
+    "ar": "الاتصال بالإنترنت",
+    "level": "net"
+   },
+   {
+    "code": "android.permission.ACCESS_NETWORK_STATE",
+    "ar": "معرفة حالة الشبكة",
+    "level": "net"
+   },
+   {
+    "code": "com.google.android.gms.permission.AD_ID",
+    "ar": "معرّف الإعلانات، بيستخدم للتتبّع",
+    "level": "ads"
+   },
+   {
+    "code": "android.permission.ACCESS_ADSERVICES_TOPICS",
+    "ar": "مواضيع الإعلانات، تتبّع",
+    "level": "ads"
+   },
+   {
+    "code": "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
+    "ar": "قياس الإعلانات، تتبّع",
+    "level": "ads"
+   },
+   {
+    "code": "android.permission.ACCESS_ADSERVICES_AD_ID",
+    "ar": "معرّف الإعلانات، تتبّع",
+    "level": "ads"
+   },
+   {
+    "code": "com.karimapps.stories.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+    "ar": "إذن داخلي من مكتبات أندرويد (مش خطر)",
+    "level": "sys"
+   }
+  ],
+  "permissions_summary": "مفيش أذونات حساسة",
+  "releases": [
+   {
+    "version": "1.1.0",
+    "name": "1.1.0 (الحالية)",
+    "date": "2026-12-11",
+    "size": 12874136,
+    "sha256": "d6bfd61d5d9f40ae5082b98f244d728b583a7c83bdb4398531f4e3693a6d020f",
+    "url": "https://github.com/krimmhywa-apps/apps-store/releases/download/apks-2026-12-11/stories-1.1.0.apk",
+    "current": true
+   }
+  ],
+  "tagline": "قصص نوح ويونس وإبراهيم ويوسف وموسى بالصوت للأطفال",
+  "shots": [
+   "/shots/stories-1.webp",
+   "/shots/stories-2.webp"
+  ],
+  "bullets": [
+   "٥ قصص بالصوت: نوح، يونس، إبراهيم، يوسف، موسى",
+   "من القرآن والتفاسير المعتمدة فقط",
+   "سؤال تفاعلي في آخر كل قصة",
+   "يفتح ويشتغل من غير إنترنت"
+  ],
+  "desc": "من عمر توبيا — خمس قصص من قصص الأنبياء مقروءة للأطفال بصوت واضح محفوظ داخل التطبيق، مع رسمة رمزية لكل قصة وسؤال بسيط في آخرها. القصص مأخوذة من القرآن الكريم والتفاسير المعتمدة فقط، من غير أي ت…"
+ },
+ {
+  "id": "puzzles",
+  "name": "ألغاز",
+  "category": "ألعاب",
+  "page": "/app/puzzles/",
+  "icon": "/icons/puzzles.png",
+  "download": "https://github.com/krimmhywa-apps/apps-store/releases/download/apks-2026-12-11/puzzles-1.1.0.apk",
+  "size": 10420137,
+  "sha256": "f8cb2492cbfa9add1269b261b423d376d6e3614bdf8c8e1b4c6059c98c333f6c",
+  "version": "1.1.0",
+  "version_code": 10100,
+  "package": "com.omartopia.puzzles",
+  "min_android": "7.0",
+  "target_android": "16",
+  "updated": "2026-12-11",
+  "permissions": [
+   {
+    "code": "android.permission.INTERNET",
+    "ar": "الاتصال بالإنترنت",
+    "level": "net"
+   },
+   {
+    "code": "android.permission.ACCESS_NETWORK_STATE",
+    "ar": "معرفة حالة الشبكة",
+    "level": "net"
+   },
+   {
+    "code": "com.google.android.gms.permission.AD_ID",
+    "ar": "معرّف الإعلانات، بيستخدم للتتبّع",
+    "level": "ads"
+   },
+   {
+    "code": "android.permission.ACCESS_ADSERVICES_TOPICS",
+    "ar": "مواضيع الإعلانات، تتبّع",
+    "level": "ads"
+   },
+   {
+    "code": "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
+    "ar": "قياس الإعلانات، تتبّع",
+    "level": "ads"
+   },
+   {
+    "code": "android.permission.ACCESS_ADSERVICES_AD_ID",
+    "ar": "معرّف الإعلانات، تتبّع",
+    "level": "ads"
+   },
+   {
+    "code": "com.karimapps.puzzles.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+    "ar": "إذن داخلي من مكتبات أندرويد (مش خطر)",
+    "level": "sys"
+   }
+  ],
+  "permissions_summary": "مفيش أذونات حساسة",
+  "releases": [
+   {
+    "version": "1.1.0",
+    "name": "1.1.0 (الحالية)",
+    "date": "2026-12-11",
+    "size": 10420137,
+    "sha256": "f8cb2492cbfa9add1269b261b423d376d6e3614bdf8c8e1b4c6059c98c333f6c",
+    "url": "https://github.com/krimmhywa-apps/apps-store/releases/download/apks-2026-12-11/puzzles-1.1.0.apk",
+    "current": true
+   },
+   {
+    "version": "apks-2026-12-11",
+    "name": "alghaz-v1.2.apk",
+    "date": "2026-12-11",
+    "size": 152924,
+    "sha256": "5cdfb404c400bd4e6d3facb33fdf8cf6894d160c627993de7cb12e634110253c",
+    "url": "https://github.com/krimmhywa-apps/apps-store/releases/download/apks-2026-12-11/alghaz-v1.2.apk",
+    "current": false
+   }
+  ],
+  "tagline": "فوازير، معلومات عامة، وتحدي كلمات — العب وتحدَّ نفسك",
+  "shots": [
+   "/shots/puzzles-1.webp",
+   "/shots/puzzles-2.webp"
+  ],
+  "bullets": [
+   "فوازير وألغاز",
+   "معلومات عامة",
+   "تحدي كلمات",
+   "يفتح ويشتغل من غير إنترنت"
+  ],
+  "desc": "من عمر توبيا — لعبة ألغاز عربية فيها فوازير وأسئلة معلومات عامة وتحدي كلمات، ومحتواها بيكبر مع الوقت. تشتغل من المتصفح، تتثبت على الشاشة الرئيسية."
+ },
+ {
+  "id": "pharaoh",
+  "name": "بقاء الفرعون",
+  "category": "ألعاب",
+  "page": "/app/pharaoh/",
+  "icon": "/icons/pharaoh.png",
+  "download": "https://github.com/krimmhywa-apps/apps-store/releases/download/apks-2026-12-11/pharaoh-1.1.0.apk",
+  "size": 12607531,
+  "sha256": "f73b22535c4b9dddc5e77430a934a58c68094e6f15d9f77a9e5e5aad8ed786bf",
+  "version": "1.1.0",
+  "version_code": 10100,
+  "package": "com.omartopia.pharaoh",
+  "min_android": "7.0",
+  "target_android": "16",
+  "updated": "2026-12-11",
+  "permissions": [
+   {
+    "code": "android.permission.INTERNET",
+    "ar": "الاتصال بالإنترنت",
+    "level": "net"
+   },
+   {
+    "code": "android.permission.ACCESS_NETWORK_STATE",
+    "ar": "معرفة حالة الشبكة",
+    "level": "net"
+   },
+   {
+    "code": "com.google.android.gms.permission.AD_ID",
+    "ar": "معرّف الإعلانات، بيستخدم للتتبّع",
+    "level": "ads"
+   },
+   {
+    "code": "android.permission.ACCESS_ADSERVICES_TOPICS",
+    "ar": "مواضيع الإعلانات، تتبّع",
+    "level": "ads"
+   },
+   {
+    "code": "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
+    "ar": "قياس الإعلانات، تتبّع",
+    "level": "ads"
+   },
+   {
+    "code": "android.permission.ACCESS_ADSERVICES_AD_ID",
+    "ar": "معرّف الإعلانات، تتبّع",
+    "level": "ads"
+   },
+   {
+    "code": "com.karimapps.pharaoh.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+    "ar": "إذن داخلي من مكتبات أندرويد (مش خطر)",
+    "level": "sys"
+   }
+  ],
+  "permissions_summary": "مفيش أذونات حساسة",
+  "releases": [
+   {
+    "version": "1.1.0",
+    "name": "1.1.0 (الحالية)",
+    "date": "2026-12-11",
+    "size": 12607531,
+    "sha256": "f73b22535c4b9dddc5e77430a934a58c68094e6f15d9f77a9e5e5aad8ed786bf",
+    "url": "https://github.com/krimmhywa-apps/apps-store/releases/download/apks-2026-12-11/pharaoh-1.1.0.apk",
+    "current": true
+   },
+   {
+    "version": "apks-2026-12-11",
+    "name": "pharaoh-v1.1.apk",
+    "date": "2026-12-11",
+    "size": 6478150,
+    "sha256": "7688a4657564d8a776e276e06fed1443bf508ef65013da6c6b6d6bb94a324f70",
+    "url": "https://github.com/krimmhywa-apps/apps-store/releases/download/apks-2026-12-11/pharaoh-v1.1.apk",
+    "current": false
+   }
+  ],
+  "tagline": "لعبة بقاء ثلاثية الأبعاد في مصر القديمة: اهرب، طوّر أسلحتك، وواجه الزعيم",
+  "shots": [
+   "/shots/pharaoh-1.webp",
+   "/shots/pharaoh-2.webp"
+  ],
+  "bullets": [
+   "قتال وبقاء ثلاثي الأبعاد في مصر القديمة",
+   "٣ أسلحة تتطور وزعيم في الآخر",
+   "تدعم اللمس على الموبايل والماوس على الكمبيوتر",
+   "يفتح ويشتغل من غير إنترنت (نسخة الأندرويد)"
+  ],
+  "desc": "من عمر توبيا — لعبة بقاء ثلاثية الأبعاد جوّه مصر القديمة: اهرب من الأعداء، طوّر ٣ أسلحة، وواجه الزعيم في الآخر. تشتغل من المتصفح على الموبايل والكمبيوتر، وتدعم اللمس والماوس. محتاجة إنترنت عشا…"
+ },
+ {
+  "id": "qarya",
+  "name": "حصن الصحراء",
+  "category": "ألعاب",
+  "page": "/app/qarya/",
+  "icon": "/icons/qarya.png",
+  "download": "https://github.com/krimmhywa-apps/apps-store/releases/download/apks-2026-12-11/qarya-1.1.0.apk",
+  "size": 14792851,
+  "sha256": "670a0f8c770fb0cb4fb27f3c6a8ca163e6c08481f881212ae34a6b5c1da28405",
+  "version": "1.1.0",
+  "version_code": 10100,
+  "package": "com.karimapps.qarya",
+  "min_android": "7.0",
+  "target_android": "16",
+  "updated": "2026-12-11",
+  "permissions": [
+   {
+    "code": "android.permission.INTERNET",
+    "ar": "الاتصال بالإنترنت",
+    "level": "net"
+   },
+   {
+    "code": "android.permission.ACCESS_NETWORK_STATE",
+    "ar": "معرفة حالة الشبكة",
+    "level": "net"
+   },
+   {
+    "code": "com.google.android.gms.permission.AD_ID",
+    "ar": "معرّف الإعلانات، بيستخدم للتتبّع",
+    "level": "ads"
+   },
+   {
+    "code": "android.permission.ACCESS_ADSERVICES_TOPICS",
+    "ar": "مواضيع الإعلانات، تتبّع",
+    "level": "ads"
+   },
+   {
+    "code": "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
+    "ar": "قياس الإعلانات، تتبّع",
+    "level": "ads"
+   },
+   {
+    "code": "android.permission.ACCESS_ADSERVICES_AD_ID",
+    "ar": "معرّف الإعلانات، تتبّع",
+    "level": "ads"
+   },
+   {
+    "code": "com.karimapps.qarya.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+    "ar": "إذن داخلي من مكتبات أندرويد (مش خطر)",
+    "level": "sys"
+   }
+  ],
+  "permissions_summary": "مفيش أذونات حساسة",
+  "releases": [
+   {
+    "version": "1.1.0",
+    "name": "1.1.0 (الحالية)",
+    "date": "2026-12-11",
+    "size": 14792851,
+    "sha256": "670a0f8c770fb0cb4fb27f3c6a8ca163e6c08481f881212ae34a6b5c1da28405",
+    "url": "https://github.com/krimmhywa-apps/apps-store/releases/download/apks-2026-12-11/qarya-1.1.0.apk",
+    "current": true
+   }
+  ],
+  "tagline": "حملة ٨ مناطق: معارك تفاعلية بتصويب وقدرات، واستكشاف بطريق مليان كمائن وكنوز",
+  "shots": [
+   "/shots/qarya-1.webp",
+   "/shots/qarya-2.webp",
+   "/shots/qarya-3.webp"
+  ],
+  "bullets": [
+   "حملة ٨ مناطق ونجوم لكل منطقة",
+   "معارك تفاعلية بتصويب وقدرات خاصة",
+   "استكشاف بطريق فيه كمائن وصناديق كنوز",
+   "تشتغل من المتصفح وتتثبت على الموبايل",
+   "يفتح ويشتغل من غير إنترنت"
+  ],
+  "desc": "من عمر توبيا — لعبة مغامرة واستراتيجية عربية: قُد زياد في حملة من ٨ مناطق من واحة الظلال لحد عرش الأمير الأسود، واكسب نجوم كل منطقة. معارك تفاعلية فيها تصويب مباشر وقدرات خاصة بجيشك، وبين المع…"
+ },
+ {
+  "id": "grill",
+  "name": "مشويات القطب",
+  "category": "ألعاب",
+  "page": "/app/grill/",
+  "icon": "/icons/grill.png",
+  "download": "https://github.com/krimmhywa-apps/apps-store/releases/download/apks-2026-12-11/polargrill-1.1.0.apk",
+  "size": 11120286,
+  "sha256": "6d6edb73cddf997d5431ff0d56c180714e6b87f489f81da9570c00784ae3a903",
+  "version": "1.1.0",
+  "version_code": 10100,
+  "package": "com.karimapps.polargrill",
+  "min_android": "7.0",
+  "target_android": "16",
+  "updated": "2026-12-11",
+  "permissions": [
+   {
+    "code": "android.permission.INTERNET",
+    "ar": "الاتصال بالإنترنت",
+    "level": "net"
+   },
+   {
+    "code": "android.permission.ACCESS_NETWORK_STATE",
+    "ar": "معرفة حالة الشبكة",
+    "level": "net"
+   },
+   {
+    "code": "com.google.android.gms.permission.AD_ID",
+    "ar": "معرّف الإعلانات، بيستخدم للتتبّع",
+    "level": "ads"
+   },
+   {
+    "code": "android.permission.VIBRATE",
+    "ar": "الاهتزاز",
+    "level": "note"
+   },
+   {
+    "code": "android.permission.ACCESS_ADSERVICES_TOPICS",
+    "ar": "مواضيع الإعلانات، تتبّع",
+    "level": "ads"
+   },
+   {
+    "code": "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
+    "ar": "قياس الإعلانات، تتبّع",
+    "level": "ads"
+   },
+   {
+    "code": "android.permission.ACCESS_ADSERVICES_AD_ID",
+    "ar": "معرّف الإعلانات، تتبّع",
+    "level": "ads"
+   },
+   {
+    "code": "com.karimapps.polargrill.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+    "ar": "إذن داخلي من مكتبات أندرويد (مش خطر)",
+    "level": "sys"
+   }
+  ],
+  "permissions_summary": "مفيش أذونات حساسة",
+  "releases": [
+   {
+    "version": "1.1.0",
+    "name": "1.1.0 (الحالية)",
+    "date": "2026-12-11",
+    "size": 11120286,
+    "sha256": "6d6edb73cddf997d5431ff0d56c180714e6b87f489f81da9570c00784ae3a903",
+    "url": "https://github.com/krimmhywa-apps/apps-store/releases/download/apks-2026-12-11/polargrill-1.1.0.apk",
+    "current": true
+   }
+  ],
+  "tagline": "لعبة شوي ثلاثية الأبعاد: غنم في الحظيرة، لحمة على الشواية، ومحل بيكبر خطوة بخطوة",
+  "shots": [
+   "/shots/grill-1.webp",
+   "/shots/grill-2.webp"
+  ],
+  "bullets": [
+   "لعبة شوي ثلاثية الأبعاد",
+   "حظيرة غنم وشواية ومكنة لحمة",
+   "تطوير العمال والشواية والترابيز",
+   "مناطق فراخ وسمك وشاحنات توصيل",
+   "يفتح ويشتغل من غير إنترنت"
+  ],
+  "desc": "من عمر توبيا — لعبة شوي ثلاثية الأبعاد: غنم في الحظيرة، لحمة على الشواية، ومحل بيكبر خطوة بخطوة. لعبة ثلاثية الأبعاد في محطة على الجليد: بتربّي الغنم في الحظيرة، وتشيل اللحمة وتوصّلها للشواية، والزبون بياخد طلبه ويدفع. بتطوّر المكنة والشواية والعمال والترابيز، وبتفتح مصادر جديدة — فراخ وسمك وشاحنات توصيل — وكل مرحلة بتديك مكافأة. تتثبت على الأندرويد."
+ },
+ {
+  "id": "floodwall",
+  "name": "جدار الطوفان",
+  "category": "ألعاب",
+  "page": "/app/floodwall/",
+  "icon": "/icons/floodwall.png",
+  "download": "https://github.com/krimmhywa-apps/apps-store/releases/download/apks-2026-12-11/floodwall-1.1.0.apk",
+  "size": 11046558,
+  "sha256": "e75847e14518fb47b231e6b7b62d92874f3f542cd54deeeab844abd7c52d13c0",
+  "version": "1.1.0",
+  "version_code": 10100,
+  "package": "com.karim.floodwall",
+  "min_android": "7.0",
+  "target_android": "16",
+  "updated": "2026-12-11",
+  "permissions": [
+   {
+    "code": "android.permission.INTERNET",
+    "ar": "الاتصال بالإنترنت",
+    "level": "net"
+   },
+   {
+    "code": "android.permission.ACCESS_NETWORK_STATE",
+    "ar": "معرفة حالة الشبكة",
+    "level": "net"
+   },
+   {
+    "code": "com.google.android.gms.permission.AD_ID",
+    "ar": "معرّف الإعلانات، بيستخدم للتتبّع",
+    "level": "ads"
+   },
+   {
+    "code": "android.permission.ACCESS_ADSERVICES_TOPICS",
+    "ar": "مواضيع الإعلانات، تتبّع",
+    "level": "ads"
+   },
+   {
+    "code": "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
+    "ar": "قياس الإعلانات، تتبّع",
+    "level": "ads"
+   },
+   {
+    "code": "android.permission.ACCESS_ADSERVICES_AD_ID",
+    "ar": "معرّف الإعلانات، تتبّع",
+    "level": "ads"
+   },
+   {
+    "code": "com.karimapps.floodwall.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+    "ar": "إذن داخلي من مكتبات أندرويد (مش خطر)",
+    "level": "sys"
+   }
+  ],
+  "permissions_summary": "مفيش أذونات حساسة",
+  "releases": [
+   {
+    "version": "1.1.0",
+    "name": "1.1.0 (الحالية)",
+    "date": "2026-12-11",
+    "size": 11046558,
+    "sha256": "e75847e14518fb47b231e6b7b62d92874f3f542cd54deeeab844abd7c52d13c0",
+    "url": "https://github.com/krimmhywa-apps/apps-store/releases/download/apks-2026-12-11/floodwall-1.1.0.apk",
+    "current": true
+   },
+   {
+    "version": "apks-2026-12-11",
+    "name": "floodwall-v1.3.apk",
+    "date": "2026-12-11",
+    "size": 468725,
+    "sha256": "cc990cfe0c8dc651211dbf4ad56184382fa4337cb5519424f927ccb6369f41c5",
+    "url": "https://github.com/krimmhywa-apps/apps-store/releases/download/apks-2026-12-11/floodwall-v1.3.apk",
+    "current": false
+   }
+  ],
+  "tagline": "لعبة بناء وصمود: جهّز الجدار قبل الطوفان، اصطاد من النهر، ووصّل المواد للمحل.",
+  "shots": [
+   "/shots/floodwall-1.webp",
+   "/shots/floodwall-2.webp"
+  ],
+  "bullets": [
+   "لعبة بناء وصمود بمنظور ثلاثي الأبعاد",
+   "اصطاد من النهر ووصّل المواد للمحل",
+   "ابني أجزاء الجدار وقوّيها ورمّم اللي اتهدّ",
+   "عمال وتطويرات: شيّال، كاشير، وعامل توصيل",
+   "يفتح ويشتغل من غير إنترنت"
+  ],
+  "desc": "من عمر توبيا — كل شوية بييجي طوفان بعد عدّاد، ومهمتك إنك تجهّز الجدار قبل ما يوصل. بتنزل النهر تصطاد وتجيب المواد، وتوصّلها للمحل، وتبني أجزاء الجدار وتقوّيها، ولو الطوفان هدّ جزء بترمّمه. الزباين بيدفعوا في المحل، والفلوس بتفتح عمال وتطويرات تخليك أسرع: عامل بيشيل، وكاشير، وعامل بيوصّل. كل طوفان تصمد فيه بيتحسب لك، وكل ما تكمل مستويات بيزيد عدد أجزاء الجدار وصعوبة الطوفانات."
+ },
+ {
+  "id": "sandsort",
+  "name": "رمل ملوّن",
+  "category": "ألعاب",
+  "page": "/app/sandsort/",
+  "icon": "/icons/sandsort.png",
+  "download": "https://github.com/krimmhywa-apps/apps-store/releases/download/apks-2026-12-11/sandsort-1.1.0.apk",
+  "size": 10350169,
+  "sha256": "2800448f6705720bd3c94a9f76f514dfa1e69121810b2707387201f6aecdd51d",
+  "version": "1.1.0",
+  "version_code": 10100,
+  "package": "com.karim.sandsort",
+  "min_android": "7.0",
+  "target_android": "16",
+  "updated": "2026-12-11",
+  "permissions": [
+   {
+    "code": "android.permission.INTERNET",
+    "ar": "الاتصال بالإنترنت",
+    "level": "net"
+   },
+   {
+    "code": "android.permission.ACCESS_NETWORK_STATE",
+    "ar": "معرفة حالة الشبكة",
+    "level": "net"
+   },
+   {
+    "code": "com.google.android.gms.permission.AD_ID",
+    "ar": "معرّف الإعلانات، بيستخدم للتتبّع",
+    "level": "ads"
+   },
+   {
+    "code": "android.permission.ACCESS_ADSERVICES_TOPICS",
+    "ar": "مواضيع الإعلانات، تتبّع",
+    "level": "ads"
+   },
+   {
+    "code": "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
+    "ar": "قياس الإعلانات، تتبّع",
+    "level": "ads"
+   },
+   {
+    "code": "android.permission.ACCESS_ADSERVICES_AD_ID",
+    "ar": "معرّف الإعلانات، تتبّع",
+    "level": "ads"
+   },
+   {
+    "code": "com.karimapps.sandsort.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+    "ar": "إذن داخلي من مكتبات أندرويد (مش خطر)",
+    "level": "sys"
+   }
+  ],
+  "permissions_summary": "مفيش أذونات حساسة",
+  "releases": [
+   {
+    "version": "1.1.0",
+    "name": "1.1.0 (الحالية)",
+    "date": "2026-12-11",
+    "size": 10350169,
+    "sha256": "2800448f6705720bd3c94a9f76f514dfa1e69121810b2707387201f6aecdd51d",
+    "url": "https://github.com/krimmhywa-apps/apps-store/releases/download/apks-2026-12-11/sandsort-1.1.0.apk",
+    "current": true
+   },
+   {
+    "version": "apks-2026-12-11",
+    "name": "sandsort-v1.1.apk",
+    "date": "2026-12-11",
+    "size": 25147,
+    "sha256": "19cdcde6a623d5da6315fe3124d57c7ecca81f20fe0ab5106e5ddc2a120fee79",
+    "url": "https://github.com/krimmhywa-apps/apps-store/releases/download/apks-2026-12-11/sandsort-v1.1.apk",
+    "current": false
+   }
+  ],
+  "tagline": "لعبة ترتيب: افصل الرمل الملوّن في مساراته، املأ الأواني، وكمّل المراحل.",
+  "shots": [
+   "/shots/sandsort-1.webp",
+   "/shots/sandsort-2.webp"
+  ],
+  "bullets": [
+   "فرز ألوان الرمل في مساراته",
+   "تراجع وخلط وتلميح ووضع تلقائي",
+   "مستويات بتزيد عدد المسارات والألوان",
+   "صغيرة الحجم",
+   "يفتح ويشتغل من غير إنترنت"
+  ],
+  "desc": "من عمر توبيا — الرمل الملوّن متكوّم فوق بعضه في مسارات، وكل مسار ليه لون. مهمتك تفرز الألوان: تلمس الكومة تاخد منها، وتحط اللون في مساره الصح، وتكمّل لحد ما كل مسار يتملى بلونه. اللعبة فيها تراجع لو غلطت، وخلط يعيد ترتيب اللي قدامك، وتلميح لو وقفت، ووضع تلقائي لو حبيت تسيبها تكمل لوحدها. كل مستوى بيزيد عدد المسارات والألوان، ولو حاولت تحط لون مالوش مكان هيقولك «ماحدش بياخد اللون ده»."
+ }
+]
