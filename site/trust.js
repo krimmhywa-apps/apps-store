@@ -76,9 +76,13 @@
       }
       card.innerHTML = h;
 
-      var hero = document.querySelector('.hero') || document.querySelector('.wrap');
+      var slot = document.getElementById('trust-slot');
+      if (slot) { slot.appendChild(card); }
+      else {
+      var hero = document.querySelector('.heroapp') || document.querySelector('.hero') || document.querySelector('.wrap');
       if (hero && hero.parentNode) hero.parentNode.insertBefore(card, hero.nextSibling);
       else document.body.appendChild(card);
+      }
 
       var btn = document.getElementById('fpcopy');
       if (btn) btn.addEventListener('click', function () {
